@@ -1,0 +1,15 @@
+{
+    "name": "Student Card App",
+    "short_name": "StudentCard",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#f7f5f5",
+    "theme_color": "#81aeb2",
+    "icons": [
+      {
+        "src": "/static/icon.png",
+        "sizes": "512x512",
+        "type": "image/png"
+      }
+    ]
+  }
